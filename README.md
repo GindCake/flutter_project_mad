@@ -1,7 +1,7 @@
 # EcoRoute Madrid
 
 ## WorkspaceGithub:  
-- Repository: https://github.com/GindCake/flutter_project_mad/edit/main
+- Repository: https://github.com/GindCake/flutter_project_mad/tree/main
 - Releases: https://github.com/iliyannikolov/flutter_project_mad/releases   
 
 Workspace: https://upm365.sharepoint.com/sites/MobileAppSite.  
