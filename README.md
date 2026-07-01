@@ -1,10 +1,10 @@
 # EcoRoute Madrid
 
 ## WorkspaceGithub:  
-- Repository: https://github.com/iliyannikolov/flutter_project_mad
+- Repository: https://github.com/GindCake/flutter_project_mad/edit/main
 - Releases: https://github.com/iliyannikolov/flutter_project_mad/releases   
 
-Workspace: https://upm365.sharepoint.com/sites/MobileAppSite .  
+Workspace: https://upm365.sharepoint.com/sites/MobileAppSite.  
 
 ## Description
 EcoRoute Madrid is a sustainability-focused application designed specifically for the UPM community. Its primary goal is to gamify the recycling process and encourage eco-friendly habits on campus. The app allows users to locate various recycling bins (Plastic, Paper, Organic, E-Waste) across the ETSI Informática and Teleco areas, track their movement path using high-precision GPS, and earn points to climb a global leaderboard. 
@@ -17,39 +17,50 @@ The app features a modular navigation system with sections for Home, Map, Chat, 
 <table>
   <tr>
     <td>
-      <img src="img/nav1.png" width="80%" alt="Dashboard"/>
+      <img src="https://github.com/user-attachments/assets/a94188cc-1d83-4628-8fbe-92d1f68efeb2" width="100%" alt="Dashboard"/>
       <p align="center">User Dashboard with Streaks and Points</p>
     </td>
     <td>
-      <img src="img/nav2.png" width="80%" alt="Interactive Map"/>
-      <p align="center">Interactive Map with UPM Bin Locations</p>
+      <img src="https://github.com/user-attachments/assets/a559c17e-a376-406b-bece-e3fa1199ad8d" width="100%" alt="Interactive Map"/>
+      <p align="center">Interactive Map with UPM Bins Locations</p>
     </td>
   </tr>
+
   <tr>
     <td>
-      <img src="img/nav3.png" width="80%" alt="Community Chat"/>
+      <img src="https://github.com/user-attachments/assets/1ada0952-c15a-49d8-b64a-eab4a1b4b80b" width="100%" alt="Community Chat"/>
       <p align="center">Real-time Community Chat (Firebase RTDB)</p>
     </td>
     <td>
-      <img src="img/nav4.png" width="80%" alt="Leaderboard"/>
-      <p align="center">Global Sustainability Rankings</p>
+      <img src="https://github.com/user-attachments/assets/d9a3e72c-f181-48ef-8e0d-0baf955a07e5" width="100%" alt="Leaderboard"/>
+      <p align="center">Reward Levels + Personal Profile</p>
     </td>
   </tr>
+
   <tr>
     <td>
-      <img src="img/nav6.png" width="80%" alt="History"/>
+      <img src="https://github.com/user-attachments/assets/2694aa42-aaa6-4ca9-af3c-66440871ffd4" width="100%" alt="History"/>
+      <p align="center">Weather Forecast</p>
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/14ba9c5e-c71d-47c6-92a8-b9fc690f0c1f" width="100%" alt="History"/>
+      <p align="center">Leaderboard</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/d0b14faa-b5ba-40cd-87c6-caaa11ade7e2" width="100%" alt="History"/>
       <p align="center">SQLite Path and Login Audit History</p>
     </td>
     <td>
-    </td>
+      </td>
   </tr>
 </table>
 
 ## Demo Video
-Video demonstrating how the app works:  
-<a href="https://vimeo.com/410664338?share=copy">
-<img src="img/thumb.png" alt="EcoRoute Demo" width="100" /> 
-</a>
+Video demonstrating how the app works: https://youtu.be/i1pmvgHvghI
+
 
 ## Features
 ### Functional Features
@@ -77,6 +88,7 @@ Video demonstrating how the app works:
 3. **Track:** Tap the **Record (Circle)** icon on the map to begin your route.
 4. **Recycle:** Approach a bin (within 20m) and confirm the recycling action in the popup dialog.
 5. **Analyze:** Visit the **History** tab to see your path records or login audit, and tap the **Share** icon to export a CSV report.
+6. **Reward System** Based on your recycling score giving QR with a discount
 
 ## Architecture
 The project follows a Clean Architecture pattern to ensure modularity:
@@ -91,4 +103,5 @@ List of MAD developers:
 - Alexander Stoyanov(a.astoyanov@alumnos.upm.es)
 
 Workload distribution between members: (50% / 50%)
+
 
