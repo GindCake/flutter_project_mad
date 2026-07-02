@@ -59,7 +59,7 @@ The app features a modular navigation system with sections for Home, Map, Chat, 
 </table>
 
 ## Demo Video
-Video demonstrating how the app works: https://youtu.be/i1pmvgHvghI
+Video demonstrating how the app works: https://youtu.be/EoSVINxzcak
 
 
 ## Features
